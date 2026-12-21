@@ -224,10 +224,7 @@ This project is developed for educational and research purposes. Its predictions
 ## 👨‍💻 Author
 
 **Abhijeet Biswas**
-
-- GitHub: [@abhijeett55](https://github.com/abhijeett55)
 - LinkedIn: [abhijeett55](https://www.linkedin.com/in/abhijeett55/)
-
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
